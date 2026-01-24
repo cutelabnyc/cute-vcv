@@ -19,7 +19,8 @@
       "description": "Pulsar synthesis oscillator with a twist",
       "tags": [
         "oscillator",
-        "polyphonic"
+        "polyphonic",
+        "Hardware clone"
       ]
     }
   ]
